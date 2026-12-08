@@ -11,7 +11,7 @@
 ### `Computer Science Student | Competitive Programmer | Developer`
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Passionate+about+Problem+Solving;Building+Backend;Exploring+Machine+Learning+%26+AI;Always+Learning+Something+New!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Passionate+about+Problem+Solving;Building+Full+Stack+Websites;Exploring+Machine+Learning+%26+AI;Always+Learning+Something+New!" alt="Typing SVG" />
 </a>
 
 <p>
