@@ -76,15 +76,6 @@
 
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rahulsahu7389&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
-
-</div>
-
----
 
 ## 🤝 Connect With Me
 
